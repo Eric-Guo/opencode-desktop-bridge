@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@opencode/desktop-bridge",
+  "version": "2.6.7",
+  "description": "Desktop renderer API and MessagePort transport for THAPE clients",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./desktop-renderer": "./src/desktop-renderer.ts",
+    "./desktop-bootstrap": "./src/desktop-bootstrap.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "bun check --no-script -p tsconfig.test.json",
+    "typecheck:tsc": "tsc --noEmit -p tsconfig.test.json",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "catalog:",
+    "@types/bun": "catalog:",
+    "@typescript/native": "catalog:",
+    "typescript": "catalog:"
+  },
+  "private": true
+}
